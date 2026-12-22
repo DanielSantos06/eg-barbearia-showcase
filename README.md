@@ -17,8 +17,8 @@ Aplicação web Full-Stack desenvolvida para a **EG Barbearia** (projeto de ~200
 - **Banco de Dados:** MySQL, PostgreSQL
 - **Versionamento & Deploy:** Git, GitHub
 
-## Demonstração (Telas)
-*(Arraste seus prints do sistema aqui — ex: tela de agendamento, dashboard admin, versão mobile)*
+## Demonstração (Varcel)
+*https://egbarbearia.vercel.app*
 
 ## Contato
 Desenvolvido por **Daniel Santos**  
